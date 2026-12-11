@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="jup taq"/>
+        <attribute name="authors" value="8Taq"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-09 03:24:01 "/>
+        <attribute name="created" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMDk7IjAzOjE2OjE0ICI7MjMyMg=="/>
+        <attribute name="edited" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMDk7IjAzOjI0OjAxICI7NTsyNDI5"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="i, jup, taq" type="Integer" array="False" size=""/>
+            <assign variable="i" expression="1"/>
+            <for variable="i" start="1" end="6" direction="inc" step="1">
+                <if expression="i%2==0">
+                    <then>
+                        <output expression="i &amp; &quot;-juft&quot;" newline="True"/>
+                    </then>
+                    <else>
+                        <output expression="i &amp; &quot;-toq&quot;" newline="True"/>
+                    </else>
+                </if>
+            </for>
+        </body>
+    </function>
+</flowgorithm>
